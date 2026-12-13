@@ -21,16 +21,3 @@
 .agent-site { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 46px; background: var(--ink); color: var(--paper); font-size: 15px; font-weight: 750; text-decoration: none; padding: 10px 16px }
 .agent-site:hover { color: white; background: var(--accent) }
 .agent-site span { font-size: 1.15em }
-.eval-example { background: #fff; padding: clamp(20px, 3vw, 42px); border: 1px solid #ccdcd7; border-radius: 12px; color: #153e40 }
-.eval-heading { display: flex; gap: 12px; align-items: center; font-size: clamp(21px, 2.2vw, 29px) }
-.eval-example > p { margin-top: 14px; font-size: 15px; color: #43635f }
-.eval-cases { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px }
-.eval-cases > div { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(16px, 2vw, 28px); color: #08685a; background: #eef9f5; border-radius: 9px }
-.eval-cases > div + div { color: #8a3c22; background: #fff4eb }
-.eval-cases p { font-size: 13px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase }
-.eval-cases blockquote { margin: 18px 0 30px; font-size: clamp(16px, 1.4vw, 20px); line-height: 1.55; color: #153e40 }
-.eval-cases strong { margin-top: auto; padding-top: 14px; border-top: 1px solid currentColor; width: 100%; font-size: 16px }
-@media (max-width: 600px) {
-  .eval-cases { grid-template-columns: 1fr }
-  .eval-cases blockquote { margin: 12px 0 18px }
-}
