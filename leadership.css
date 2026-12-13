@@ -34,6 +34,15 @@
 @media(max-width:930px){.yf-footer .yf-inner{grid-template-columns:1fr 1fr}.yf-author{grid-column:1/-1}}
 @media(max-width:600px){.yf-footer .yf-inner{grid-template-columns:1fr;gap:22px;padding:34px 0}.yf-footer a{min-height:40px}.yf-footer strong{margin-bottom:3px}}
 
+/* Reserve the screenshots’ intrinsic dimensions before lazy loading so
+   links to the framework and books land in the right place. */
+#agents .visual-button img[width][height] {aspect-ratio:revert-layer}
+
+/* Practical resources sit alongside the writing they accompany. */
+.books-band .resources {margin-top:36px}
+.books-band .resources > .kicker {margin-bottom:12px}
+.books-band .resource-row:last-child {padding-bottom:0}
+
 /* Product management practice */
 .visually-hidden {
   position:absolute;
