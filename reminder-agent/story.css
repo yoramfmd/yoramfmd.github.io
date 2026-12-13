@@ -93,7 +93,7 @@ section.ds{width:100%;max-width:none;margin:0;background:var(--ds-wash);border-b
 .ds .ds-back svg{transform:rotate(180deg)}
 .ds .ds-back:not(:disabled):hover{background:white;border-color:var(--ds-ink)}
 .ds .ds-meta{font-size:12px;color:#5d6a7d;margin-top:19px;line-height:1.45}
-.ds .ds-chat{font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;color:#16161b}
+.ds .ds-chat{container:chat / inline-size;font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;color:#16161b}
 .ds .ds-macbar{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e4e5e9;background:linear-gradient(#fcfcfd,#f6f6f9);min-height:72px;padding:10px 21px;gap:8px}
 .ds .ds-lights{display:flex;gap:7px;min-width:53px}
 .ds .ds-lights i{background:#ff6058;box-shadow:inset 0 0 0 .7px #0001;border-radius:50%;width:12px;height:12px}
@@ -103,7 +103,8 @@ section.ds{width:100%;max-width:none;margin:0;background:var(--ds-wash);border-b
 .ds .ds-recipients small{display:block;margin-top:2px;color:#646570;font-weight:450;font-size:12px}
 .ds .ds-recipients>span{display:flex}
 .ds .ds-recipients>span b,.ds .ds-initial{display:grid;place-items:center;border-radius:50%;width:35px;height:35px;background:linear-gradient(145deg,#6595b8,#367196);color:#fff;font-size:16px;font-weight:550;flex:none}
-.ds .ds-initial.plum,.ds .ds-recipients>span b+b{background:linear-gradient(145deg,#af94ce,#7948a0)}
+.ds .ds-recipients>span b.me{background:#076edc}
+.ds .ds-initial.plum,.ds .ds-recipients>span b.plum{background:linear-gradient(145deg,#af94ce,#7948a0)}
 .ds .ds-recipients>span b+b{margin-left:-9px;box-shadow:0 0 0 2px #f8f8fa}
 .ds .ds-day,.ds .ds-time{font-size:12px;font-weight:500;color:#6c6e78}
 .ds .ds-day{min-width:53px;text-align:right}
@@ -297,11 +298,18 @@ dialog.ds-pop::backdrop{background:#0a1b34a6;backdrop-filter:blur(4px)}
  .ds-pop .ds-all :is(td,th){padding:7px 4px;font-size:11px}
  .ds-pop .ds-all .ds-chip{padding:3px;font-size:10px}
 }
+@container chat (max-width:445px){
+ .ds .ds-day{display:none}
+ .ds .ds-macbar{justify-content:flex-start;gap:12px}
+}
+@container chat (max-width:320px){
+ .ds .ds-lights{display:none}
+ .ds .ds-macbar{justify-content:center}
+}
 @media(max-width:380px){
- .ds .ds-nav .ds-ic,.ds .ds-day,.ds .ds-roomhead span{display:none}
+ .ds .ds-nav .ds-ic,.ds .ds-roomhead span{display:none}
  .ds .ds-nav a{font-size:11px;gap:3px}
  .ds button.ds-forward{font-size:13px;padding:0 12px}
- .ds .ds-macbar{justify-content:flex-start;gap:25px}
  .ds .ds-panel :is(.ds-board,.ds-eval){--pad:10px}
  .ds .ds-testpick button{font-size:12px}
  .ds .ds-chip{white-space:normal}
