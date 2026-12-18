@@ -1,0 +1,44 @@
+.rank-mark{display:block;border:0;background:transparent;cursor:pointer;padding:0;text-align:left;font:500 13px/1.42 var(--sans);color:var(--muted);margin-top:8px}
+.rank-mark strong{display:block;font-size:14px;font-weight:800;color:var(--ink)}
+.rank-mark sup{line-height:0;font-size:11px;margin-left:1px}
+.rank-mark:hover strong,.rank-mark:focus-visible strong{text-decoration:underline;text-underline-offset:3px}
+#work .rank-note{margin:14px 0 0;font:500 13px/1.5 var(--sans);color:var(--muted)}
+#work .rank-note+.book-context{margin-top:14px}
+#rank-dialog .rank-head .kicker{color:var(--muted)}
+.rank-mark:focus-visible,#rank-dialog button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media(max-width:1150px){.rank-mark{font-size:14px}.rank-mark strong{font-size:15px}}
+#rank-dialog{width:min(510px,92vw);padding:clamp(20px,4vw,34px);color:var(--ink);background:var(--paper);border:none;max-height:88vh;overflow-y:auto;box-shadow:0 15px 60px #10223326}
+#rank-dialog::backdrop{background:rgba(12,22,33,.44)}
+#rank-dialog .rank-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#rank-dialog button{font:500 26px/1 var(--sans);color:inherit;background:transparent;border:none;padding:0;width:34px;height:34px;cursor:pointer}
+#rank-dialog h2{font-size:29px;margin:10px 0 12px}
+#rank-dialog dl{margin:16px 0 0}
+#rank-dialog dt{font-size:17px;font-weight:800;line-height:1.3;margin-top:15px;padding-top:15px;border-top:1px solid var(--line);letter-spacing:-.02em}
+#rank-dialog p:not(.kicker),#rank-dialog dd{font-size:15px;line-height:1.5;color:var(--muted);margin:6px 0 0}
+/* Section 04: six AI titles, followed by medicine and writing. */
+.books-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px clamp(20px,2.6vw,40px)}
+.books-grid .book{display:grid;grid-template-columns:var(--cover) minmax(0,1fr);gap:clamp(14px,1.55vw,22px);align-items:stretch;--cover:clamp(94px,8.4vw,112px);padding-top:20px}
+.books-grid .cover-link,.books-grid .cover{width:var(--cover);height:auto;aspect-ratio:5/8;object-fit:contain;object-position:top left}
+.books-grid .cover-light{aspect-ratio:auto;outline:1px solid #b3b7b4;outline-offset:-1px}
+.books-grid .book-copy{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.books-grid .book .kicker{font-size:11px;line-height:1.4;margin-bottom:7px}
+.books-grid .book h3{font-size:clamp(17px,1.45vw,20px);line-height:1.25;text-wrap:balance}
+.books-grid .book-links{margin-top:auto;gap:0 16px;align-items:center;padding-top:5px}
+.books-grid .book-links>a,.books-grid .book-release{font-size:14px;font-weight:700;line-height:1.45;min-height:40px;display:inline-flex;align-items:center}
+.books-grid .book-release{color:var(--muted);font-weight:600;display:block;min-height:0;padding:9px 0}
+.books-grid .book-release time{white-space:nowrap}
+.books-grid .rank-mark{font-size:13px;line-height:1.4;text-wrap:pretty}
+.books-grid .rank-mark strong{font-size:13px}
+@media(min-width:621px) and (max-width:979px){
+ .books-grid .book{display:flex;flex-direction:column;--cover:clamp(110px,16vw,144px);gap:14px}
+ .books-grid .book-copy{flex:1}
+ .books-grid .book-links{gap:0 10px}
+}
+@media(max-width:620px){
+ .books-grid{grid-template-columns:1fr;gap:17px}
+ .books-grid .book{--cover:clamp(88px,25vw,110px);padding-top:17px;gap:18px}
+ .books-grid .book-copy{gap:0}
+ .books-grid .book h3{font-size:19px}
+ .books-grid .book-links{gap:0 12px}
+ .books-grid .book-links>a{min-height:42px}
+}
