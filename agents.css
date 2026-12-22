@@ -30,3 +30,7 @@
 .case-intro strong{color:var(--accent);font-size:15px}
 .case-intro:hover strong{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:820px){.agents-section .case-intro{grid-template-columns:1fr;gap:12px;padding:19px}.case-intro img{max-height:220px;object-fit:cover}}
+
+#agent-networkbuilder .agent-copy h3{max-width:15ch}
+#agent-networkbuilder .agent-actions{gap:12px;flex-wrap:wrap}
+#agent-networkbuilder .agent-site{padding-inline:12px}
